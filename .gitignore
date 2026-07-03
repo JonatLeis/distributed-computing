@@ -1,0 +1,13 @@
+# Build artifacts
+bin/
+*.o
+*.a
+
+# SLURM output
+*.out
+*.err
+
+# Editor / OS
+.DS_Store
+*.swp
+*~
